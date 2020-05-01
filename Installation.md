@@ -28,4 +28,4 @@ cd modules
 git clone https://github.com/nedpals/vex.git
 ```
 
-If you have installed Vex successfully, then you can proceed to the `Get Started` section or start using it directly.
+If you have installed Vex successfully, then you can proceed to the [Getting Started](../Introduction#getting-started) section or start using it directly.
