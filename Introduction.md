@@ -4,7 +4,7 @@ Vex is an easy-to-use, modular web framework written on V. It's design is based 
 - `server` - The server submodule. It is used for running an HTTP server.
 - `router` - The router submodule. It handles the creation of routes and listening incoming requests for matching the right handlers.
 - `ctx` - The context submodule. It contains the type declarations for the request (`Req`) and response (`Resp`) structs as well as its related methods.
-- `mime` - The MIME submodule. It is used for identifying appropriate MIME data types based on the file format given. Clone of [v-mime](https://github.com/nedpals/v-mime).
+- `mime` - The MIME submodule. It is used for identifying appropriate MIME data types based on the file format given. A fork of [v-mime](https://github.com/nedpals/v-mime).
 - `html` The HTML submodule. It is used for declarative building of HTML views/user interface.
 - `utils` - The utilities submodule. Helper methods that are shared by the above submodules but can be used in your own project as well.
 
