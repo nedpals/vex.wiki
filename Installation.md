@@ -2,7 +2,7 @@
 To use Vex, you need to use the latest version of the [V compiler](https://github.com/vlang/v).
 
 ### Windows
-If you are using V on Windows, it's better to use PowerShell for this installation process as there are commands that can be used both on Powershell and Unix Terminal Shell but not on Command Prompt (CMD).
+If you are using V on Windows, it's better to use PowerShell for this installation process as there are some commands that can be used both on Powershell and Unix Terminal Shell but not on Command Prompt (CMD).
 
 ## Via Package Manager
 ### VPM
