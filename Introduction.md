@@ -43,7 +43,7 @@ We have now initiated the server, now it's time to create our first route for th
 
 ```v
 //   mut s := server.new()
-s.get('/greet/:name', fn (req ctx.Req, res ctx.Resp) {
+s.get('/greet/:name', fn (req ctx.Req, res mut ctx.Resp) {
    // route code goes here
 })
 ```
@@ -51,7 +51,7 @@ The `get` method allows us to create a `GET` route which we can use to access a 
 
 We can now send whatever we want to this route. In this case, we need to send the words "Hello" and the name of the person specified by the user. Inside the route function, do the following:
 ```v
-// s.get('/greet/:name', fn (req ctx.Req, res ctx.Resp) {
+// s.get('/greet/:name', fn (req ctx.Req, res mut ctx.Resp) {
    name := req.params['name']
    res.send('Hello, $name!', 200)
 // })
@@ -74,7 +74,7 @@ import vex.ctx
 fn main() {
    // Code goes here!
    mut s := server.new()
-   s.get('/greet/:name', fn (req ctx.Req, res ctx.Resp) {
+   s.get('/greet/:name', fn (req ctx.Req, res mut ctx.Resp) {
      name := req.params['name']
      res.send('Hello, $name!', 200)
    })
