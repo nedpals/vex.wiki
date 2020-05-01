@@ -1,5 +1,5 @@
 ## What is Vex
-Vex is an easy-to-use, modular web framework written on V. It's design is based on the [Sinatra](https://sinatrarb.com)-family of frameworks ([Express](https://expressjs.com), [Gin](https://github.com/gin-gonic/gin), and [Kemal](https://kemalcr.com)). It is composed of the following submodules:
+Vex is an easy-to-use, modular web framework written on V. It's design is inspired from the **KISS** (**K**eep **I**t **S**imple, **S**tupid) principle and is composed of the following submodules:
 
 - `server` - The server submodule. It is used for running an HTTP server.
 - `router` - The router submodule. It handles the creation of routes and listening incoming requests for matching the right handlers.
@@ -26,7 +26,7 @@ fn main() {
    // Code goes here!
 }
 ```
-> **TIP!**: If you installed Vex as a global module, just replace `vex.` with `nedpals.vex.` instead.
+> **TIP**: If you installed Vex as a global module, just replace `vex.` with `nedpals.vex.` instead.
 
 #### Initializing the server
 We cannot be able to access the greeter without initiating a new instance of the HTTP server. Below of the commented code inside the `main` function, type the following code.
