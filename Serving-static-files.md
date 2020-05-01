@@ -1,4 +1,4 @@
-In other frameworks, serving static files such as images, videos, and more is really easy by attaching a middleware to the server/instance. In the newer versions of Vex, this is not the case anymore as the framework does not provide a builting function or middleware for serving static files for flexibility. It encourages to build custom routes by leveraging wildcard routes and `send_file` function instead. Below is a code you can use in order to serve files:
+In other frameworks, serving static files such as images, videos, and more is really easy by attaching a middleware to the server/instance. In the newer versions of Vex, this is not the case anymore as the framework does not provide a built-in function or middleware for serving static files for flexibility. It encourages to build custom routes by leveraging wildcard routes and `send_file` function instead. Below is a code you can use in order to serve files:
 
 ```v
 module main
