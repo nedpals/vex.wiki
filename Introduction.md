@@ -11,7 +11,7 @@ Vex is an easy-to-use, modular web framework written on V. It's design is based 
 Not all of the submodules are needed for a typical Vex web project. The `ctx` and `server` submodules are sufficient enough for you to get started.
 
 ## Getting Started
-> This tutorial assumes that you have decent knowledge of the V language and have Vex installed. If you haven't installed it yet, please proceed first to the [installation page](/installation) then go back here if you are done.
+> This tutorial assumes that you have decent knowledge of the V language and have Vex module installed. If you haven't installed it yet, please proceed first to the [installation page](../Installation) then go back here once you're done.
 
 ### Simple greeter web site
 We are gonna be doing a simple web site which greets the person based on the name provided. At the root of your project directory, create a file named `greeter.v`. Afterwards, copy the following contents:
@@ -72,6 +72,7 @@ import vex.server
 import vex.ctx
 
 fn main() {
+   // Code goes here!
    mut s := server.new()
    s.get('/greet/:name', fn (req ctx.Req, res ctx.Resp) {
      name := req.params['name']
