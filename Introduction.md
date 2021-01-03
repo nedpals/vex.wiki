@@ -1,12 +1,14 @@
 ## What is Vex
-Vex is an easy-to-use, modular web framework written on V. It's design is inspired from the **KISS** (**K**eep **I**t **S**imple, **S**tupid) principle and is composed of the following submodules:
+Vex is an easy-to-use, modular web framework written on V. It's design is inspired from the **KISS** (**K**eep **I**t **S**imple, **S**tupid) approach and is consists of the following submodules:
 
-- `server` - The server submodule. It is used for running an HTTP server.
-- `router` - The router submodule. It handles the creation of routes and listening incoming requests for matching the right handlers.
-- `ctx` - The context submodule. It contains the type declarations for the request (`Req`) and response (`Resp`) structs as well as its related methods.
-- `mime` - The MIME submodule. It is used for identifying appropriate MIME data types based on the file format given. A fork of [v-mime](https://github.com/nedpals/v-mime).
-- `html` The HTML submodule. It is used for declarative building of HTML views/user interface.
-- `utils` - The utilities submodule. Helper methods that are shared by the above submodules but can be used in your own project as well.
+|  name  |                                                  Purpose                                                           |
+|--------|--------------------------------------------------------------------------------------------------------------------|
+|`server`|Used for creating and running a HTTP server.                                                                        |
+|`router`|Handles the creation and handling of routes as well as the middleware system.|
+|  `ctx` |Contains the type declarations for the request (`Req`) and response (`Resp`) structs as well as its related methods.|
+| `mime` |Used for identifying appropriate MIME data types based on the file format given. A fork of [v-mime](https://github.com/nedpals/v-mime)|
+| `html` |Used for declarative building of HTML views/user interface                                                          |
+| `utils`|Helper methods that are shared by the above submodules but can be used in your own project as well.                 |
 
 Not all of the submodules are needed for a typical Vex web project. The `ctx` and `server` submodules are sufficient enough for you to get started.
 
