@@ -1,4 +1,4 @@
-## What is Vex
+## What is VEX
 Vex is an easy-to-use, modular web framework written on V. It's design is inspired from the **KISS** (**K**eep **I**t **S**imple, **S**tupid) approach and is consists of the following submodules:
 
 |  name  |                                                  Purpose                                                           |
