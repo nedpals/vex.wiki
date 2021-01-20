@@ -27,6 +27,7 @@ It's design is inspired from the **KISS** (**K**eep **I**t **S**imple, **S**tupi
 Not all of the SubModules are needed for a typical Vex web project. The `ctx` and `server` SubModules are sufficient enough for you to get started.
 
 ## Getting Started
+> A video version of this tutorial is available: https://youtu.be/U-MquC3OKtM
 
 We are gonna be doing a simple Web site which greets the person based on the name provided. At the root of your project directory, create a file named `vex.v`. Afterwards, copy the following contents:
 
