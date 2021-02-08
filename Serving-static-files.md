@@ -3,16 +3,17 @@ In other frameworks, serving static files such as images, videos, and more is re
 ```v
 module main
 
-import vex.server
-import vex.ctx
+import nedpals.vex.server
+import nedpals.vex.ctx
+import nedpals.vex.router
 
 fn main() {
-   mut s := server.new()
-   s.get('/public/*filename', fn (req ctx.Req, res mut ctx.Resp) {
+   mut app := router.new()
+   app.route(.get, '/public/*filename', fn (req &ctx.Req, mut res ctx.Resp) {
        filename := req.params['filename']
        res.send_file('/public/$filename', 200)
    })
-   s.serve(6789)
+   server.serve(app, 8080)
 }
 ```
 `send_file` can automatically set the appropriate headers (such as `Content-Type`) to the files so no need to set up it manually.
