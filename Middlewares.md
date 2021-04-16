@@ -1,3 +1,5 @@
+> This section only applies to the old versions of Vex. This will be revised soon.
+
 Middlewares are special functions used for executing code, manipulating the flow or the request and response contexts before passing to the next handler. In short, if you have used middlewares inside your project, the flow will look like this:
 ```
 Processing Requests -> Middleware -> Route Handler -> Write Response
